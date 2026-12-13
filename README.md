@@ -1,3 +1,5 @@
+> Part of [B2G-24-014](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau). These are the scripts of the `forApproval` campaign. The versions used for the final result (`Oct1_2025_preCWR`) differ slightly, and are kept with their outputs in [XHHbbtt_StatisticalAnalysis/lxplus_FullCLs](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau/XHHbbtt_StatisticalAnalysis/tree/main/lxplus_FullCLs).
+
 ## Instructions (TO BE RUN ON LXPLUS): 
 
 First, we need to set up **COMBINE** and **COMBINE harvester** followed by this repository:
@@ -12,6 +14,8 @@ cmsenv
 ```bash
 git -c advice.detachedHead=false clone --depth 1 --branch v10.2.1 https://github.com/cms-analysis/HiggsAnalysis-CombinedLimit.git HiggsAnalysis/CombinedLimit
 ```
+(The lxplus area that produced the B2G-24-014 results had `v10.1.0` checked out.)
+
 ## Checkout (As this can change) the recommended tag on the link below for COMBINE HARVESTOR
 
 ```bash
@@ -27,7 +31,7 @@ scram b -j 8
 
 ```bash
 cd $CMSSW_BASE/src
-git clone https://github.com/gparida/FullCLs_scripts_XHbbtautau.git 
+git clone https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau/FullCLs_scripts_XHbbtautau.git 
 cd FullCLs_scripts_XHbbtautau/BTagVetoRegionForGraviton/Run2_Unblinding_forApproval_spin2
 ```
 
