@@ -1,4 +1,4 @@
-> Part of [B2G-24-014](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau). These are the scripts of the `forApproval` campaign. The versions used for the final result (`Oct1_2025_preCWR`) differ slightly, and are kept with their outputs in [XHHbbtt_StatisticalAnalysis/lxplus_FullCLs](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau/XHHbbtt_StatisticalAnalysis/tree/main/lxplus_FullCLs).
+> Part of [B2G-24-014](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau). These scripts produced the final (`Oct1_2025_preCWR`) Full CLs toys for all Graviton mass points (`forApproval_spin2`) and for Radion 1000 and 1200 GeV (`forApproval_spin0`). The other Radion mass points were run with slightly different versions. All final scripts and outputs are in [XHHbbtt_StatisticalAnalysis/lxplus_FullCLs](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau/XHHbbtt_StatisticalAnalysis/tree/main/lxplus_FullCLs).
 
 ## Instructions (TO BE RUN ON LXPLUS): 
 
